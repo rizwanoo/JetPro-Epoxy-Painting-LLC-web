@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Barlow", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-crimson: #9E1B1B;
+  --color-cobalt: #244D86;
+  --color-silver: #B8C1CA;
+  --color-champagne: #D4A44C;
+  --color-ice: #EEF2F5;
+  --color-ivory: #FAF8F3;
+  --color-slate-deep: #303A46;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #FAF8F3;
+    color: #303A46;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    font-family: var(--font-sans);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Borderless editorial CTA styling */
+.cta-borderless {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: transparent;
+  border: 0;
+  padding: 0.5rem 0;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: color 220ms cubic-bezier(0.16, 1, 0.3, 1), opacity 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.cta-borderless::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 1.5px;
+  background-color: currentColor;
+  transform: scaleX(0.38);
+  transform-origin: left center;
+  transition: transform 320ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.cta-borderless:hover::after,
+.cta-borderless:focus-visible::after {
+  transform: scaleX(1);
+}
+
+.cta-borderless .cta-arrow {
+  transition: transform 260ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.cta-borderless:hover .cta-arrow,
+.cta-borderless:focus-visible .cta-arrow {
+  transform: translateX(5px);
+}
+
+/* Subtle metallic surface sheen animation */
+@keyframes resinSheen {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.metallic-ambient-bg {
+  background: linear-gradient(115deg, #EEF2F5 0%, #FAF8F3 38%, #E5EBF1 70%, #F7F4EC 100%);
+  background-size: 220% 220%;
+  animation: resinSheen 18s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .metallic-ambient-bg {
+    animation: none;
+  }
+  .cta-borderless::after,
+  .cta-borderless .cta-arrow {
+    transition: none;
+  }
+}

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="jpCobalt" x1="12" y1="12" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#244D86" />
+      <stop offset="100%" stop-color="#17345E" />
+    </linearGradient>
+    <linearGradient id="jpChampagne" x1="20" y1="20" x2="100" y2="95" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E7CD98" />
+      <stop offset="55%" stop-color="#D6B77A" />
+      <stop offset="100%" stop-color="#B08D4F" />
+    </linearGradient>
+    <linearGradient id="jpSilver" x1="24" y1="88" x2="96" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8F9BA8" />
+      <stop offset="50%" stop-color="#DCE3EA" />
+      <stop offset="100%" stop-color="#B8C1CA" />
+    </linearGradient>
+  </defs>
+  <polygon points="60,6 112,34 112,86 60,114 8,86 8,34" fill="url(#jpCobalt)" />
+  <polygon points="60,13 105,38 105,82 60,107 15,82 15,38" stroke="url(#jpChampagne)" stroke-width="2.5" fill="none" />
+  <path d="M26 76 L62 28 L94 46 L58 94 Z" fill="url(#jpSilver)" opacity="0.22" />
+  <path d="M32 72 L56 36 L68 36 L49 79 C46 86 39 89 31 87 L34 79 C38 80 41 78 43 74 Z" fill="#FFFFFF" />
+  <path d="M62 36 L82 36 C91 36 96 42 96 50 C96 59 90 65 79 65 L69 65 L64 78 L54 78 Z M72 56 L79 56 C83 56 86 54 86 50 C86 47 84 45 79 45 L75 45 Z" fill="url(#jpChampagne)" />
+  <path d="M22 86 L98 86" stroke="url(#jpSilver)" stroke-width="2" opacity="0.7" />
+</svg>

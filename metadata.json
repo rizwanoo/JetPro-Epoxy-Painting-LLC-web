@@ -1,0 +1,6 @@
+{
+  "name": "JetPro Epoxy Painting LLC",
+  "description": "Turning Concrete Into Luxury. Metallic, decorative flake, and custom epoxy flooring across the Bay Area, California.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
